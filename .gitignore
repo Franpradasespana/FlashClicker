@@ -1,0 +1,4 @@
+dist/
+version_python/dist/
+__pycache__/
+*.syso
